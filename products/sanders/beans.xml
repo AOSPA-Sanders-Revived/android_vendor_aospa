@@ -10,7 +10,7 @@
   <project path="vendor/motorola/sanders" name="AOSPA-Sanders-Revived/vendor_motorola_sanders" remote="github" revision="calcite" />
 
   <!-- QCOM HALs -->
-  <project path="hardware/qcom/display" name="AOSPA/android_hardware_qcom_display" remote="aospa" revision="uvite-89xx" />
+  <project path="hardware/qcom/display" name="AOSPA-Sanders-Revived/android_hardware_qcom_display" remote="github" revision="uvite-89xx" />
   <project path="hardware/qcom/gps" name="AOSPA/android_hardware_qcom_gps" remote="aospa" revision="calcite-legacy-component">
     <linkfile src="gps_vendor_product.mk" dest="vendor/qcom/defs/product-defs/vendor/gps-product-hal.mk" />
     <linkfile src="gps_vendor_board.mk" dest="vendor/qcom/defs/board-defs/vendor/gps-board.mk" />
