@@ -15,7 +15,7 @@
     <linkfile src="gps_vendor_product.mk" dest="vendor/qcom/defs/product-defs/vendor/gps-product-hal.mk" />
     <linkfile src="gps_vendor_board.mk" dest="vendor/qcom/defs/board-defs/vendor/gps-board.mk" />
   </project>
-  <project path="hardware/qcom/media" name="AOSPA/android_hardware_qcom_media" remote="aospa" revision="uvite-89xx" />
+  <project path="hardware/qcom/media" name="AOSPA-Sanders-Revived/android_hardware_qcom_media" remote="github" revision="uvite-89xx" />
   <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="AOSPA/android_hardware_qcom_audio" remote="aospa" revision="uvite-89xx" />
   <!-- msm8953's 4.9 kernel exports the legacy thermal event interface. -->
   <remove-project name="AOSPA/android_hardware_qcom_thermal" />
