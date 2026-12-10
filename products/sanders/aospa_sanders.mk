@@ -16,9 +16,6 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
 # Inherit from sanders device configuration.
 $(call inherit-product, device/motorola/sanders/device.mk)
 
-# QTI Adreno 5xx component
-$(call inherit-product-if-exists, vendor/qcom/common/vendor/adreno-5xx/adreno-5xx-vendor.mk)
-
 # Inherit from common AOSPA configuration.
 $(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
