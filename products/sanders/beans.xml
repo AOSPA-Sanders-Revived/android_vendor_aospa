@@ -22,7 +22,6 @@
   <project path="vendor/qcom/opensource/thermal-hal" name="AOSPA/android_hardware_qcom_thermal" remote="aospa" revision="calcite-legacy" />
   <!-- sanders uses its own lights AIDL HAL (device/motorola/sanders/lights). -->
   <remove-project name="platform/vendor/qcom-opensource/lights" />
-  <project path="vendor/qcom/common/vendor/adreno-5xx" name="AOSPA-Sanders-Revived/vendor_qcom_adreno-5xx" remote="github" revision="calcite" />
 
   <!-- Additional Hardware & Tools -->
   <project path="bootable/deprecated-ota" name="AOSPA-Sanders-Revived/android_bootable_deprecated-ota" remote="github" revision="vauxite" />
