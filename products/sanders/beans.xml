@@ -20,8 +20,6 @@
   <!-- msm8953's 4.9 kernel exports the legacy thermal event interface. -->
   <remove-project name="AOSPA/android_hardware_qcom_thermal" />
   <project path="vendor/qcom/opensource/thermal-hal" name="AOSPA/android_hardware_qcom_thermal" remote="aospa" revision="calcite-legacy" />
-  <!-- sanders uses its own lights AIDL HAL (device/motorola/sanders/lights). -->
-  <remove-project name="platform/vendor/qcom-opensource/lights" />
 
   <!-- Additional Hardware & Tools -->
   <project path="bootable/deprecated-ota" name="AOSPA-Sanders-Revived/android_bootable_deprecated-ota" remote="github" revision="vauxite" />
